@@ -1,0 +1,18 @@
+# Kişisel veri
+/db/
+*.db
+*.db-shm
+*.db-wal
+
+# Derleme çıktıları
+bin/
+obj/
+node_modules/
+/src/MyCar.Api/wwwroot/
+/web/dist/
+*.user
+.vs/
+TestResults/
+
+# Bu bilgisayara özel ayarlar
+/.claude/settings.local.json
